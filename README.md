@@ -55,7 +55,7 @@ Git · GitHub · Docker · AWS · GitHub Actions · Postman
 I'm always open to connecting with developers, exchanging ideas, collaborating on interesting projects, and contributing to open source.
 
 - GitHub: [@rajnish612](https://github.com/rajnish612)
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/rajnish-nath-45452b346
 
 ---
 
