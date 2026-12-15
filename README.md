@@ -53,22 +53,6 @@
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajnish612&theme=github-compact&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
-</p>
-
----
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rajnish612&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub Trophies" />
-</p>
-
----
-
 ## 🌐 Connect With Me
 
 <p align="center">
